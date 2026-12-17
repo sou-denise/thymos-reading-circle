@@ -1,14 +1,11 @@
 /**
- * PENDÊNCIAS DE PUBLICAÇÃO — THYMOS 2027
+ * DESTINOS OFICIAIS — THYMOS 2027
  *
- * 1. Cole a URL oficial e completa do checkout PagSeguro em registrationUrl.
- *    Enquanto estiver vazia, nenhum link ou botão de compra será exibido.
- * 2. Informe o e-mail oficial em contactEmail para ativar o contato no rodapé.
- * 3. Revise o arquivo PUBLICACAO.md antes de publicar.
- *
- * Não substitua estes campos por links temporários, WhatsApp ou páginas não oficiais.
+ * Revise o arquivo PUBLICACAO.md antes de publicar.
+ * Não substitua estes campos por links temporários ou páginas não oficiais.
  */
 export const thymosConfig = {
-  registrationUrl: "",
-  contactEmail: "",
+  registrationUrl: "https://pag.ae/82s44TMjt",
+  whatsappUrl: "https://wa.me/message/3QLIVXGFVPFEC1",
+  contactEmail: "demachadopsi@gmail.com",
 } as const;

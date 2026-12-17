@@ -4,6 +4,7 @@ import { thymosConfig } from "@/config/thymos";
 
 import { navigation } from "./content";
 import { RegistrationCTA } from "./RegistrationCTA";
+import { WhatsAppCTA } from "./WhatsAppCTA";
 
 export function Footer() {
   const email = thymosConfig.contactEmail.trim();
@@ -37,6 +38,7 @@ export function Footer() {
           </nav>
           <div className="lg:col-span-4 lg:flex lg:flex-col lg:items-end">
             <RegistrationCTA variant="outline" />
+            <WhatsAppCTA className="mt-4" />
             {hasOfficialEmail ? (
               <a
                 href={`mailto:${email}`}

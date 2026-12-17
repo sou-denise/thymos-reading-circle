@@ -17,6 +17,7 @@ import {
 import { books, faqs, movements } from "./content";
 import { RegistrationCTA } from "./RegistrationCTA";
 import { SectionHeading } from "./SectionHeading";
+import { WhatsAppCTA } from "./WhatsAppCTA";
 
 const features: Array<{ icon: LucideIcon; title: string; text: string }> = [
   {
@@ -447,6 +448,7 @@ function InvestmentSection() {
             </div>
             <div className="flex flex-col justify-center border-t border-border pt-8 lg:col-span-4 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
               <RegistrationCTA />
+              <WhatsAppCTA className="mt-3 w-full" />
               <p className="mt-4 text-center text-xs leading-5 text-muted-foreground">
                 A inscrição será aberta pelo checkout oficial PagSeguro.
               </p>

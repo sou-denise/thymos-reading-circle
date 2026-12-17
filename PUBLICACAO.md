@@ -2,14 +2,17 @@
 
 Esta é uma versão de trabalho. A página não foi publicada e nenhum domínio foi conectado.
 
+## Destinos oficiais configurados
+
+- Checkout PagSeguro: `https://pag.ae/82s44TMjt`.
+- WhatsApp: `https://wa.me/message/3QLIVXGFVPFEC1`.
+- E-mail: `demachadopsi@gmail.com`.
+
 ## Pendências obrigatórias
 
-1. Abrir `src/config/thymos.ts`.
-2. Inserir a URL oficial completa do checkout PagSeguro em `registrationUrl`. Enquanto o campo estiver vazio, a página mostra apenas “Inscrições em breve”, sem link de compra.
-3. Inserir o e-mail oficial em `contactEmail`. Enquanto o campo estiver vazio, o rodapé mostra “Contato em configuração”.
-4. Conferir preços, parcelamento e benefícios das primeiras inscrições com as condições reais do checkout.
-5. Confirmar o calendário diretamente com as participantes antes do início; não acrescentar datas ou horários provisórios à página.
-6. Revisar toda a página em celular e desktop antes da publicação.
+1. Conferir preços, parcelamento e benefícios das primeiras inscrições com as condições reais do checkout.
+2. Confirmar o calendário diretamente com as participantes antes do início; não acrescentar datas ou horários provisórios à página.
+3. Revisar toda a página em celular e desktop antes da publicação.
 
 ## Cuidados permanentes
 

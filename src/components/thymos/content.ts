@@ -59,7 +59,7 @@ export const faqs = [
   {
     question: "O THYMOS é terapia?",
     answer:
-      "Não. O THYMOS é uma experiência educacional e cultural de leitura e desenvolvimento pessoal. Não é psicoterapia, grupo terapêutico ou acompanhamento clínico.",
+      "Não. O THYMOS é um círculo de leitura, desenvolvimento pessoal e expansão feminina. É uma experiência educacional e cultural que reúne mulheres em torno de livros, conversas e reflexões. Não é psicoterapia, grupo terapêutico ou acompanhamento clínico.",
   },
   {
     question: "Preciso participar de todos os encontros?",

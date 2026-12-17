@@ -26,10 +26,37 @@ describe("THYMOS 2027 — regras de inscrição", () => {
     expect(container.textContent).toContain("Até 30");
   });
 
-  it("não oferece link de inscrição enquanto a URL oficial estiver vazia", () => {
+  it("direciona todos os CTAs de inscrição ao checkout oficial do PagSeguro", () => {
     renderPage();
-    expect(screen.queryByRole("link", { name: /quero me inscrever/i })).not.toBeInTheDocument();
-    expect(screen.getAllByText("Inscrições em breve")).toHaveLength(2);
+    const links = screen.getAllByRole("link", { name: /quero me inscrever/i });
+    expect(links.length).toBeGreaterThan(0);
+    links.forEach((link) => expect(link).toHaveAttribute("href", "https://pag.ae/82s44TMjt"));
+  });
+
+  it("oferece o WhatsApp oficial no investimento e no rodapé", () => {
+    renderPage();
+    const links = screen.getAllByRole("link", {
+      name: "Dúvidas e informações pelo WhatsApp",
+    });
+    expect(links).toHaveLength(2);
+    links.forEach((link) =>
+      expect(link).toHaveAttribute("href", "https://wa.me/message/3QLIVXGFVPFEC1"),
+    );
+  });
+
+  it("oferece o e-mail oficial como contato alternativo no rodapé", () => {
+    renderPage();
+    expect(screen.getByRole("link", { name: "demachadopsi@gmail.com" })).toHaveAttribute(
+      "href",
+      "mailto:demachadopsi@gmail.com",
+    );
+  });
+
+  it("apresenta a definição atualizada de que o THYMOS não é terapia", () => {
+    const { container } = renderPage();
+    expect(container.textContent).toContain(
+      "Não. O THYMOS é um círculo de leitura, desenvolvimento pessoal e expansão feminina. É uma experiência educacional e cultural que reúne mulheres em torno de livros, conversas e reflexões. Não é psicoterapia, grupo terapêutico ou acompanhamento clínico.",
+    );
   });
 
   it("reserva o benefício de mapeamento para as cinco primeiras inscrições", () => {
