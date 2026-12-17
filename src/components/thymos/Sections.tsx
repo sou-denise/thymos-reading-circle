@@ -252,11 +252,7 @@ function HowItWorksSection() {
 }
 
 function MethodSection() {
-  const steps = [
-    { title: "Compreender", text: "O que o autor propõe e quais ideias estruturam a obra." },
-    { title: "Questionar", text: "Quais ideias merecem reflexão, aprofundamento ou contraponto." },
-    { title: "Integrar", text: "O que levar para a maneira de pensar, escolher e viver." },
-  ] as const;
+  const steps = ["Ler", "Investigar", "Reconhecer", "Integrar", "Experimentar", "Expandir"] as const;
 
   return (
     <section
@@ -269,26 +265,21 @@ function MethodSection() {
           id="metodo-title"
           eyebrow="05 · O método"
           title="Da leitura à elaboração própria."
-          description="Um percurso em três gestos para aproximar as ideias dos livros da experiência de cada participante."
+          description="A leitura será conduzida por um percurso de reflexão e aplicação, aproximando as ideias dos livros da vida."
         />
-        <div className="mt-14 grid border-y border-border md:grid-cols-3 lg:mt-20">
+        <ol className="mt-10 grid border-t border-border sm:grid-cols-2 lg:mt-14 lg:grid-cols-3">
           {steps.map((step, index) => (
-            <article
-              key={step.title}
-              className="border-b border-border py-8 last:border-b-0 md:border-b-0 md:py-10 md:pl-8 md:first:pl-0 md:[&:not(:first-child)]:border-l"
+            <li
+              key={step}
+              className="flex items-baseline gap-5 border-b border-border py-7 sm:px-6 lg:py-8"
             >
               <span className="font-display text-sm italic text-gold">0{index + 1}</span>
-              <h3 className="mt-7 font-display text-4xl font-light tracking-[-0.025em]">
-                {step.title}
+              <h3 className="font-display text-3xl font-light tracking-[-0.025em] sm:text-4xl">
+                {step}
               </h3>
-              <p className="mt-4 max-w-xs text-base leading-7 text-muted-foreground">{step.text}</p>
-            </article>
+            </li>
           ))}
-        </div>
-        <p className="mt-12 max-w-4xl font-display text-3xl font-light italic leading-snug text-primary sm:text-4xl">
-          Não é necessário concordar com tudo. A disposição para pensar com liberdade é parte da
-          experiência.
-        </p>
+        </ol>
       </div>
     </section>
   );
